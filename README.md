@@ -25,16 +25,6 @@ e é assim que venho me encontrando no mundo da **programação**.
 
 ---
 
-## 🌧️ HidroIA
-
-O HidroIA é um projeto acadêmico do IFSC sobre alagamentos em Florianópolis. O painel explora dados históricos de chuva e ocorrências documentadas de 2015 a 2025.
-
-A versão online reúne mapa e filtros meteorológicos, comparação de 11 experimentos, um laboratório para treinar e consultar modelos e um fluxograma interativo da metodologia.
-
-[Abrir o HidroIA no Render](https://hidroia.onrender.com/) · [Explorar a metodologia](https://hidroia.onrender.com/metodologia)
-
----
-
 ## 📊 Estatísticas GitHub
 
 ![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=thaliab13-web&show_icons=true&theme=tokyonight)
